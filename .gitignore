@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+
+# Created by the notebooks and the export scripts
+datasets/
+outputs/
+*.weights.h5
+*.onnx
